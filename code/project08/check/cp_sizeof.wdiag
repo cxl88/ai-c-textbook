@@ -1,0 +1,7 @@
+cp_sizeof.c: In function 'f':
+cp_sizeof.c:7:39: warning: 'sizeof' on array function parameter 't' will return size of 'float *' [-Wsizeof-array-argument]
+    7 |     printf("函数中：%d\n", (int)sizeof(t));
+      |                                       ^
+cp_sizeof.c:5:14: note: declared here
+    5 | void f(float t[])
+      |        ~~~~~~^~~

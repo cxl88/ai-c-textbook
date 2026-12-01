@@ -1,0 +1,7 @@
+bad_param.c:5:16: error: unknown type name 'b'
+    5 | int add(int a, b)
+      |                ^
+bad_param.c: In function 'main':
+bad_param.c:12:20: warning: implicit declaration of function 'add' [-Wimplicit-function-declaration]
+   12 |     printf("%d\n", add(2, 3));
+      |                    ^~~
