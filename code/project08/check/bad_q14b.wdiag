@@ -1,0 +1,8 @@
+bad_q14b.c: In function 'to_temp':
+bad_q14b.c:20:11: warning: variable 't' set but not used [-Wunused-but-set-variable]
+   20 |     float t;
+      |           ^
+bad_q14b.c:23:1: error: control reaches end of non-void function [-Werror=return-type]
+   23 | }
+      | ^
+cc1.exe: some warnings being treated as errors

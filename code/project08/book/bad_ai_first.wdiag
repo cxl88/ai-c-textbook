@@ -1,0 +1,7 @@
+bad_ai_first.c: In function 'main':
+bad_ai_first.c:18:9: error: too many arguments to function 'is_high'
+   18 |     if (is_high(t, limit))             // 想把阈值也传进去
+      |         ^~~~~~~
+bad_ai_first.c:5:5: note: declared here
+    5 | int is_high(float t)                   // AI 第一次给出的函数
+      |     ^~~~~~~

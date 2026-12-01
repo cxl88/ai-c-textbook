@@ -1,0 +1,7 @@
+mut_temp1.c: In function 'main':
+mut_temp1.c:18:11: error: void value not ignored as it ought to be
+   18 |         t = to_temp(v);                // 调用换算函数
+      |           ^
+mut_temp1.c:27:15: error: void value not ignored as it ought to be
+   27 |             t = to_temp(v);            // 循环调用，每路一次
+      |               ^

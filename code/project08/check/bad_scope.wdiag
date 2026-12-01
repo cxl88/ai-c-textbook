@@ -1,0 +1,8 @@
+bad_scope.c: In function 'main':
+bad_scope.c:11:13: warning: unused variable 'k' [-Wunused-variable]
+   11 |         int k = i * 10;
+      |             ^
+bad_scope.c:13:20: error: 'k' undeclared (first use in this function)
+   13 |     printf("%d\n", k);
+      |                    ^
+bad_scope.c:13:20: note: each undeclared identifier is reported only once for each function it appears in

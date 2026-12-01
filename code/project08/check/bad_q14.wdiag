@@ -1,0 +1,17 @@
+bad_q14.c: In function 'main':
+bad_q14.c:11:9: warning: implicit declaration of function 'to_temp' [-Wimplicit-function-declaration]
+   11 |     t = to_temp(v);
+      |         ^~~~~~~
+bad_q14.c: At top level:
+bad_q14.c:16:5: error: conflicting types for 'to_temp'; have 'int(float)'
+   16 | int to_temp(float v);
+      |     ^~~~~~~
+bad_q14.c:16:1: note: an argument type that has a default promotion cannot match an empty parameter name list declaration
+   16 | int to_temp(float v);
+      | ^~~
+bad_q14.c:11:9: note: previous implicit declaration of 'to_temp' with type 'int()'
+   11 |     t = to_temp(v);
+      |         ^~~~~~~
+bad_q14.c:17:1: error: expected identifier or '(' before '{' token
+   17 | {
+      | ^

@@ -1,0 +1,11 @@
+bad_nodecl.c: In function 'main':
+bad_nodecl.c:9:9: warning: implicit declaration of function 'parallel' [-Wimplicit-function-declaration]
+    9 |     r = parallel(220, 330);            // 调用在定义之前
+      |         ^~~~~~~~
+bad_nodecl.c: At top level:
+bad_nodecl.c:14:7: error: conflicting types for 'parallel'; have 'float(float,  float)'
+   14 | float parallel(float r1, float r2)     // 函数定义
+      |       ^~~~~~~~
+bad_nodecl.c:9:9: note: previous implicit declaration of 'parallel' with type 'int()'
+    9 |     r = parallel(220, 330);            // 调用在定义之前
+      |         ^~~~~~~~

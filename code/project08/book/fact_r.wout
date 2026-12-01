@@ -1,0 +1,9 @@
+调用 fact(4)
+调用 fact(3)
+调用 fact(2)
+调用 fact(1)
+fact(1) 返回 1
+fact(2) 返回 2
+fact(3) 返回 6
+fact(4) 返回 24
+4! = 24
